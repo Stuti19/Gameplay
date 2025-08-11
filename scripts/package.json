@@ -1,0 +1,9 @@
+{
+  "name": "play-store-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "fetchGames.js",
+  "dependencies": {
+    "google-play-scraper": "^9.1.1"
+  }
+}

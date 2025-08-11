@@ -1,0 +1,3 @@
+@echo off
+echo Starting GamePlay with reduced logging...
+flutter run --verbose=false --suppress-analytics 

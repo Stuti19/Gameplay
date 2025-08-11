@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "934145638116",
+    "project_id": "gamepad-9c981",
+    "storage_bucket": "gamepad-9c981.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934145638116:android:5b313043659e2d25e9b6f1",
+        "android_client_info": {
+          "package_name": "com.example.gameplay"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "934145638116-9vr2q13vtkj3dr0uc5h4a7h88ai7otm9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gameplay",
+            "certificate_hash": "4b3b99bc3e67a149dd6c23a8ac852487e4747048"
+          }
+        },
+        {
+          "client_id": "934145638116-os9rm1ouc3apl3tf3gdo9qrv1egjme1o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7LswhHv3PpYF-AYmHrebFCPKMfNigQzs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "934145638116-os9rm1ouc3apl3tf3gdo9qrv1egjme1o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
